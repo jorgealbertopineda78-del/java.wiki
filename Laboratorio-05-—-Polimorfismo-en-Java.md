@@ -80,7 +80,7 @@ Tu tarea es ampliar la jerarquía existente aplicando polimorfismo real.
 
 ## Instrucciones
 
-### Parte 1 — Ampliar la jerarquía del Lab04 *(en clase con el profesor)*
+### Parte 1 — Ampliar la jerarquía del Lab04 *(en clase)*
 
 Reutiliza o recrea las clases `Personaje`, `Guerrero`, `Mago` y `Arquero` del Lab04.
 
