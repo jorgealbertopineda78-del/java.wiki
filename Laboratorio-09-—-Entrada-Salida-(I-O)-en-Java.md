@@ -364,11 +364,12 @@ bitacora.txt   (97 bytes)
 
 ## Preguntas de reflexión
 
-Responde en `respuestas.txt`:
+Responde en `respuestas.docx`:
 
 1. ¿Cuál es la diferencia entre `FileWriter(archivo)` y `FileWriter(archivo, true)`? ¿Qué pasaría con la bitácora si usaras el primero?
 2. ¿Por qué es importante verificar si un archivo existe antes de leerlo? ¿Qué excepción lanzaría Java si intentas leer un archivo que no existe sin verificar?
 3. ¿Qué ventaja tiene `BufferedReader` sobre leer el archivo directamente con `FileReader`? ¿Qué hace el "buffer" en este contexto?
+4. ¿Definir Enums en java, para que sirven investigar y listar en documento las clases similares a `BufferedReader y BufferedWriter` y `FileReader y FileWriter`?
 
 ---
 
