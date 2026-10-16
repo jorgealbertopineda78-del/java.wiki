@@ -124,7 +124,7 @@ Abre VS Code → panel de Extensiones (`Ctrl+Shift+X`) → instala estas tres:
 
 ## Instrucciones
 
-### Parte 1 — Crear el proyecto con Spring Initializr *(en clase con el profesor)*
+### Parte 1 — Crear el proyecto con Spring Initializr 
 
 1. Abre el navegador → **https://start.spring.io**
 
@@ -159,7 +159,7 @@ Abre VS Code → panel de Extensiones (`Ctrl+Shift+X`) → instala estas tres:
 
 ---
 
-### Parte 2 — Explorar el proyecto generado *(en clase con el profesor)*
+### Parte 2 — Explorar el proyecto generado 
 
 Spring Initializr generó esta estructura:
 
@@ -194,7 +194,7 @@ public class HolaMundoApplication {
 
 ---
 
-### Parte 3 — Primer controlador: el "Hola Mundo" *(en clase con el profesor)*
+### Parte 3 — Primer controlador: el "Hola Mundo" 
 
 Crea la carpeta `controller/` dentro de `com/gremio/`:
 - Clic derecho sobre `com/gremio/` → **New Folder** → `controller`
@@ -235,7 +235,7 @@ public class SaludoController {
 
 ---
 
-### Parte 4 — Primera vista: `saludo.html` *(en clase con el profesor)*
+### Parte 4 — Primera vista: `saludo.html` 
 
 Crea **`src/main/resources/templates/saludo.html`**:
 
@@ -282,7 +282,7 @@ Crea **`src/main/resources/templates/saludo.html`**:
 
 ---
 
-### Parte 5 — Ejecutar y ver el resultado *(en clase con el profesor)*
+### Parte 5 — Ejecutar y ver el resultado 
 
 **Opción A — Terminal integrada de VS Code** (`Ctrl+` `` ` ``):
 
