@@ -422,6 +422,7 @@ Responde en `respuestas.txt`:
 1. ¿Qué hace `@Entity`? ¿Por qué se requiere el constructor vacío?
 2. ¿Por qué `ContactoRepository` no tiene ningún método escrito pero aun así puedes llamar `findAll()` y `save()`?
 3. ¿Qué diferencia hay entre `@GetMapping` y `@PostMapping`? ¿Cuándo usarías cada uno?
+4. Agregar modulos de delete y update
 
 ---
 
