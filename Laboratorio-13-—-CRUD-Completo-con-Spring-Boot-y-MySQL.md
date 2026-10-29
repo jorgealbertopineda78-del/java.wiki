@@ -418,7 +418,7 @@ Responde en `respuestas.txt`:
 
 1. ¿Por qué agregamos la capa Service? ¿Qué problema resuelve tener el Controller hablando directo con el Repository?
 2. El formulario `formulario.html` sirve tanto para crear como para editar. ¿Cómo sabe Thymeleaf si mostrar "Nuevo Contacto" o "Editar Contacto"? ¿Qué papel juega el campo `<input type="hidden" th:field="*{id}" />`?
-3. `repo.save(contacto)` hace INSERT cuando el contacto es nuevo y UPDATE cuando ya existe. ¿Cómo sabe JPA la diferencia?
+3. `repo.save(contacto)` hace INSERT cuando el contacto es nuevo y UPDATE cuando ya existe. ¿Cómo sabe JPA la diferencia? y Explicar la clase servicio, @PostMapping get mapping  
 
 ---
 
